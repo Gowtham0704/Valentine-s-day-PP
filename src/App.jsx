@@ -118,7 +118,7 @@ function App() {
       ) : (
         <div className="card">
           <h1 className="title">
-            <span className="highlight">Aishu,</span>
+            <span className="highlight">Prithi Pachiappan,</span>
             Will you marry me... ? 
             <br />
             💖💞
